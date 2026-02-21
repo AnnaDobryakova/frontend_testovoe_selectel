@@ -1,0 +1,19 @@
+<div class="menu-component">
+    <div class="header">
+        <app-header [selectedType]="selectedType" [countItems]="countItems" [total]="total"></app-header>
+    </div>
+
+    <div class="layout">
+        <app-sidebar (typeChanged)="changeType($event)"></app-sidebar>
+        <div class="main">
+            <div class="items" *ngFor="let item of items">
+                <mat-checkbox 
+                    [checked]="!!item.checked"
+                    (change)="onItemChecked(item, $event.checked)">
+                </mat-checkbox>
+                {{ item.label }}
+                <div class="price">Значение: {{ item.price }}</div>
+            </div>
+        </div>
+    </div>
+</div>

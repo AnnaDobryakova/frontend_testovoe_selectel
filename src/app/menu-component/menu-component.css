@@ -1,0 +1,31 @@
+.menu-component {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 20px;
+    height: 100%;
+    width: 100%;
+    flex: 1;
+}
+
+.layout {
+    display: flex;
+    flex: 1;
+}
+
+.items {
+    gap: 30px;
+}
+
+.price {
+    display: flex;
+    flex-direction: column;
+    margin-left: 45px;
+
+}

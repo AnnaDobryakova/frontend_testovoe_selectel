@@ -1,0 +1,37 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: #f5f5f5;
+    font-size: 30px;
+    border: 3px solid #b9b9b9;
+}
+
+.header__content {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__left {
+    display: flex;
+    align-items: center;
+}
+
+.header__right {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.header__choose {
+    display: flex;
+    align-items: center;
+}
+
+.header__total {
+    display: flex;
+    align-items: center;
+}
